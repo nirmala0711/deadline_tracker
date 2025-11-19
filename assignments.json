@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "course": "AI/ML Development",
+    "assignment": "Flask App Submission",
+    "deadline": "2025-11-23",
+    "difficulty": "High",
+    "hours_estimate": 15
+  },
+  {
+    "id": 2,
+    "course": "Web Technologies",
+    "assignment": "Client-Side Portfolio Draft",
+    "deadline": "2025-11-20",
+    "difficulty": "Medium",
+    "hours_estimate": 6
+  },
+  {
+    "id": 3,
+    "course": "Communication & Finnish",
+    "assignment": "Oral Presentation Prep",
+    "deadline": "2025-11-25",
+    "difficulty": "Low",
+    "hours_estimate": 2
+  },
+  {
+    "id": 4,
+    "course": "RDI Research Methods",
+    "assignment": "Thesis Proposal Outline",
+    "deadline": "2025-12-15",
+    "difficulty": "High",
+    "hours_estimate": 25
+  },
+  {
+    "id": 5,
+    "course": "General Studies",
+    "assignment": "Health and Safety Quiz",
+    "deadline": "2025-11-10",
+    "difficulty": "Low",
+    "hours_estimate": 1
+  }
+]

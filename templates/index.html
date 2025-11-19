@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metropolia Deadline Tracker</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🗓️ Metropolia AI Deadline Tracker</h1>
+        <p>This tool uses a simple **AI-like Priority Score** to rank assignments based on **Immediacy (Days Remaining)** and **Effort (Hours Estimate & Difficulty)**, helping you focus on the highest-impact tasks first.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Priority Score</th>
+                    <th>Course</th>
+                    <th>Assignment</th>
+                    <th>Deadline</th>
+                    <th>Days Left</th>
+                    <th>Difficulty</th>
+                    <th>Est. Hours</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for assignment in assignments %}
+                
+                {% set row_class = "" %}
+                {% if assignment.is_overdue %}
+                    {% set row_class = "overdue" %}
+                {% elif assignment.priority_score > 3 %} {% set row_class = "priority-high" %}
+                {% endif %}
+
+                <tr class="{{ row_class }}">
+                    <td>{{ assignment.priority_score }}</td>
+                    <td>{{ assignment.course }}</td>
+                    <td>{{ assignment.assignment }}</td>
+                    <td>{{ assignment.deadline }}</td>
+                    <td>
+                        {% if assignment.is_overdue %}
+                            OVERDUE ({{ assignment.days_remaining * -1 }} days ago)
+                        {% else %}
+                            {{ assignment.days_remaining }} days
+                        {% endif %}
+                    </td>
+                    <td>{{ assignment.difficulty }}</td>
+                    <td>{{ assignment.hours_estimate }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

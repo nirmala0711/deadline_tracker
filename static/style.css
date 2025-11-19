@@ -1,0 +1,55 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+}
+
+h1 {
+    color: #007bff;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Priority Classes (The Visual Feedback) */
+
+/* High Priority / Imminent Deadline */
+.priority-high {
+    background-color: #ffdddd;
+    color: #cc0000;
+    font-weight: bold;
+    border-left: 5px solid #cc0000; /* Red left border */
+}
+
+/* Overdue Assignments */
+.overdue {
+    background-color: #aaaaaa;
+    color: white;
+    text-decoration: line-through;
+}
